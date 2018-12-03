@@ -8,4 +8,4 @@ SSL 是一个缩写，代表的是 Secure Sockets Layer。它是支持在 Intern
 ## 什么是 OpenSSL？
 OpenSSL 不仅仅是 SSL。它可以实现消息摘要、文件的加密和解密、数字证书、数字签名 和随机数字。OpenSSL 不只是 API，它还是一个命令行工具。命令行工具可以完成与 API 同样的工作， 而且更进一步，可以测试 SSL 服务器和客户机。
 
-参考连接[https://www.ibm.com/developerworks/cn/linux/l-openssl.html#artrelatedtopics]
+[参考连接](https://www.ibm.com/developerworks/cn/linux/l-openssl.html#artrelatedtopics)
